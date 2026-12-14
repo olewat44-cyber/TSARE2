@@ -1,0 +1,75 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+engine_name="Trainz Reimplementation"
+_global_script_classes=[]
+_global_script_class_icons={}
+
+[application]
+
+config/name="Trainz Reimplementation"
+run/main_scene="res://Main.tscn"
+main_scene="res://Main.tscn"
+config/features=PoolStringArray( "Mobile" )
+config/version="1.0"
+
+[autoload]
+
+Systems="res://scripts/systems/Systems.gd"
+ContentManager="res://scripts/systems/ContentManager.gd"
+PhysicsManager="res://scripts/systems/PhysicsManager.gd"
+AddonImporter="res://scripts/systems/AddonImporter.gd"
+
+[display]
+
+window/size/width=1280
+window/size/height=720
+window/handheld/orientation="landscape"
+window/stretch/mode="2d"
+window/stretch/aspect="keep"
+window/vsync/use_vsync=false
+window/dpi/allow_hidpi=true
+
+[input]
+
+mouse_emulate_touch=false
+mouse_emulate_touch_on_mobile=true
+mouse_emulate_touch_on_desktop=false
+touch/emulate_mouse_from_touch=true
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+pointing/emulate_mouse_from_touch=true
+
+[network]
+
+limits/max_connections_per_host=4
+
+[physics]
+
+2d/solver/body_max_contacts_reported=0
+2d/solver/state_stack_size=64
+2d/solver/solver_weighted_average=true
+2d/continuous_cd/enabled=true
+2d/continuous_cd/sweep_margin=0.001
+2d/continuous_cd/sweep_max_radius_ratio=0.5
+3d/solver/solver_weighted_average=true
+3d/solver/contact_joint_bias=0.2
+3d/default_gravity=9.8
+3d/continuous_cd/max_impulse_clip=1000.0
+
+[rendering]
+
+quality/drivers/compatibility=true
+quality/3d/default/msaa_2d=0
+quality/texture_compression/compress_etc=true
+limits/opengl/texture_max_size=4096
+quality/2d/lights/max_lights=16
